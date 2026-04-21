@@ -1,0 +1,50 @@
+[
+	{
+		"id": 1,
+		"title": "Complete React project UI",
+		"description": "Finish homepage and dashboard using Tailwind CSS",
+		"status": "in-progress",
+		"priority": "high",
+		"dueDate": "2026-04-22"
+	},
+	{
+		"id": 2,
+		"title": "Learn Next.js SSR",
+		"description": "Understand server-side rendering with practical examples",
+		"status": "pending",
+		"priority": "medium",
+		"dueDate": "2026-04-25"
+	},
+	{
+		"id": 3,
+		"title": "Build REST API",
+		"description": "Create API using Node.js, Express, and test with Postman",
+		"status": "pending",
+		"priority": "high",
+		"dueDate": "2026-04-27"
+	},
+	{
+		"id": 4,
+		"title": "Fix bugs in KeenKeeper",
+		"description": "Resolve issues in timeline and stats page",
+		"status": "in-progress",
+		"priority": "high",
+		"dueDate": "2026-04-21"
+	},
+	{
+		"id": 5,
+		"title": "Read JavaScript ES6 topics",
+		"description": "Study destructuring, spread operator, promises, and async/await",
+		"status": "completed",
+		"priority": "low",
+		"dueDate": "2026-04-15"
+	},
+	{
+		"id": 6,
+		"title": "Prepare portfolio",
+		"description": "Update GitHub projects and create personal portfolio website",
+		"status": "pending",
+		"priority": "medium",
+		"dueDate": "2026-04-30"
+	}
+]
